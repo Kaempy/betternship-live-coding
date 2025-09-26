@@ -1,0 +1,4 @@
+- Build a small React app with the following features:
+- Show three products (Notebook, Pen, Backpack) with their name, price, and an Add to Cart button.
+- When I click Add to Cart, show a Cart section below that lists the items I’ve added. If I click the button again for the same item, increase its quantity instead of duplicating it. The Cart should also display the total price.
+- Add a Discount Code box. If I type SAVE10 and press Apply, reduce the total by 10%. Any other code should do nothing.
